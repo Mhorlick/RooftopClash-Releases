@@ -2,7 +2,14 @@
 
 A 4v4 elemental team shooter for Windows, in development. This page holds only the game downloads, not the source code.
 
-No version is available yet. When one is, it will be under **Releases**.
+## Play
+
+1. Download [RooftopClashLauncher.exe](https://github.com/Mhorlick/RooftopClash-Releases/releases/latest/download/RooftopClashLauncher.exe).
+2. Open it. The launcher downloads the game (about 4 GB), starts it, and installs later updates.
+
+Windows may warn about an unknown publisher, because the game is not signed: choose **More info**, then **Run anyway**.
+
+This is an early test version. All versions are under [Releases](https://github.com/Mhorlick/RooftopClash-Releases/releases).
 
 ## Credits
 
